@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" width="480" height="400" role="img" aria-label="NoteMate">
+  <title>NoteMate</title>
+  <rect width="120" height="100" fill="#1C1F1D"/>
+  <g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 74V30L54 66M54 74V30" stroke="#7FC49B"/>
+    <path d="M54 74V44L70 62L86 44V74" stroke="#E2A272"/>
+  </g>
+  <circle cx="70" cy="62" r="4" fill="#7FC49B"/>
+</svg>
